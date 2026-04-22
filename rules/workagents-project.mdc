@@ -1,0 +1,13 @@
+---
+description: WorkAgents repo — prefer skills under skills/; agents under agents/; run setup.sh to link into tool paths.
+globs:
+  - "**/*"
+---
+
+# WorkAgents repository
+
+- Canonical **Agent Skills** live under `skills/<name>/SKILL.md`.
+- **Agent** prompts live under `agents/*.md`; `.agent/agents/` should mirror them via `scripts/setup.sh --with-agents`.
+- **Strict Delegation**: The Main Agent MUST NOT write implementation code, tests, or build configurations (`build.gradle.kts`). These tasks MUST be delegated to `android-layer-implementer` or `remediator`.
+- **Commit per Gate**: A `git commit` MUST be executed immediately after any gate's verification script (`verify_*.sh`) returns success. Do not bundle multiple gates into one commit.
+- Do not introduce `npx skills` in this repo’s setup flow unless the team explicitly adopts it.

@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+.idea/
+*.iml
+.cursor/settings.json
+
+# Python (skill scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs & temp
+*.log
+*.tmp
+.cache/
+
+# scripts/setup.sh install outputs (symlinks / vendor paths)
+.agents/
+.cursor/agents/
+.cursor/rules/
+.claude/
+.agent/agents/
+.agent/rules/
+.gemini/
+.codex/
+.antigravity/

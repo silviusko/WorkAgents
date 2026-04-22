@@ -1,0 +1,46 @@
+# Context specification — `{{feature}}`
+
+> Copy to `document/context_spec_{{feature}}.md`. Every BDD scenario needs a stable **SC-*** id.
+
+## Pattern language
+
+- **Architecture**: …
+- **Tech stack / JVM**: …
+- **Bounded contexts → modules**: …
+- **DI (Hilt)**: …
+
+## BDD scenarios (Gherkin)
+
+### SC-001 — …
+
+```gherkin
+Feature: …
+  Scenario: …
+    Given …
+    When …
+    Then …
+```
+
+(Add scenarios SC-002 …)
+
+## Design by contract
+
+| Component | Preconditions | Postconditions | Invariants | BDD IDs |
+|-----------|---------------|----------------|------------|---------|
+| … | … | … | … | SC-… |
+
+## Determinism
+
+- Time / randomness / I/O: …
+
+## First launch / bulk local I/O (if applicable)
+
+- User-observable behavior, idempotency, failure: …
+
+## Calendar / time-zone (if applicable)
+
+- Zone / grouping rules: …
+
+## Open questions
+
+- …
